@@ -1,0 +1,36 @@
+.model-viewer {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+}
+
+.model-viewer:active { cursor: grabbing; }
+.model-viewer canvas { display: block; width: 100% !important; height: 100% !important; }
+
+.model-viewer__loader {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,.65);
+  font: 400 9px 'DM Mono', monospace;
+  letter-spacing: .14em;
+}
+
+.model-viewer__loader img { width: 88px; height: 88px; object-fit: cover; border-radius: 50%; filter: blur(7px); }
+
+.model-viewer__capture {
+  position: absolute;
+  z-index: 5;
+  top: 18px;
+  right: 18px;
+  padding: 9px 13px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(7,10,12,.56);
+  font: 400 8px 'DM Mono', monospace;
+  letter-spacing: .12em;
+  backdrop-filter: blur(12px);
+}

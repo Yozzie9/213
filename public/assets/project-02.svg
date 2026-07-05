@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850">
+  <defs><linearGradient id="a" x1="0" y1="1" x2="1"><stop stop-color="#150f20"/><stop offset=".6" stop-color="#522a71"/><stop offset="1" stop-color="#d9ff72"/></linearGradient><filter id="b"><feTurbulence type="fractalNoise" baseFrequency=".01" numOctaves="2"/><feDisplacementMap in="SourceGraphic" scale="80"/></filter></defs>
+  <rect width="1000" height="850" fill="#0c0c0f"/>
+  <circle cx="600" cy="410" r="310" fill="url(#a)" filter="url(#b)"/>
+  <circle cx="600" cy="410" r="190" fill="#0c0c0f"/>
+  <path d="M80 740h840M80 110h840" stroke="#eff8dd" stroke-opacity=".23"/>
+  <text x="80" y="90" fill="#d8dad6" font-family="monospace" font-size="16" letter-spacing="5">IDENTITY SYSTEM / 02</text>
+</svg>

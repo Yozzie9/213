@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="a" cx="67%" cy="46%" r="58%"><stop offset="0" stop-color="#789d75"/><stop offset=".26" stop-color="#304c48"/><stop offset=".62" stop-color="#101c21"/><stop offset="1" stop-color="#060708"/></radialGradient>
+    <filter id="n"><feTurbulence baseFrequency=".012" numOctaves="3" seed="8"/><feDisplacementMap in="SourceGraphic" scale="80"/></filter>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9f33d" stop-opacity=".42"/><stop offset="1" stop-color="#3b7066" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#a)"/>
+  <path d="M1080 90c257 73 446 316 415 544-32 231-282 389-569 324-249-56-399-297-293-527 76-165 237-389 447-341Z" fill="none" stroke="url(#b)" stroke-width="76" opacity=".5" filter="url(#n)"/>
+  <circle cx="1220" cy="505" r="240" fill="none" stroke="#d8efe0" stroke-opacity=".13" stroke-width="2"/>
+  <circle cx="1220" cy="505" r="330" fill="none" stroke="#d8efe0" stroke-opacity=".06" stroke-width="2"/>
+</svg>

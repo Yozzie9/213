@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850">
+  <defs><radialGradient id="a" cx="50%" cy="45%"><stop stop-color="#dde7e2"/><stop offset=".22" stop-color="#748d85"/><stop offset=".6" stop-color="#1a2a29"/><stop offset="1" stop-color="#090b0d"/></radialGradient><filter id="b"><feTurbulence baseFrequency=".015" numOctaves="4" seed="3"/><feDisplacementMap in="SourceGraphic" scale="90"/></filter></defs>
+  <rect width="1000" height="850" fill="url(#a)"/>
+  <path d="M500 90c227 10 346 215 260 415-54 125-146 218-260 284-114-66-206-159-260-284C154 305 273 100 500 90Z" fill="none" stroke="#cbff83" stroke-width="18" opacity=".5" filter="url(#b)"/>
+  <circle cx="500" cy="420" r="205" fill="none" stroke="#fff" stroke-opacity=".2"/>
+  <text x="70" y="90" fill="#d8deda" font-family="monospace" font-size="16" letter-spacing="5">GENERATIVE FORM / 03</text>
+</svg>

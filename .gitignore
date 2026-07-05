@@ -1,0 +1,12 @@
+node_modules
+.pnpm-store
+.vercel
+.video-tools
+dist
+build
+.next
+tmp
+outputs
+video_work
+.env
+.env.local

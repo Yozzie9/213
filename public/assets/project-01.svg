@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 800">
+  <defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#0b1315"/><stop offset=".48" stop-color="#27514d"/><stop offset="1" stop-color="#afb793"/></linearGradient><radialGradient id="b"><stop stop-color="#dfffa0"/><stop offset="1" stop-color="#7aa373" stop-opacity="0"/></radialGradient><filter id="f"><feTurbulence baseFrequency=".008" numOctaves="3" seed="14"/><feDisplacementMap in="SourceGraphic" scale="64"/></filter></defs>
+  <rect width="1800" height="800" fill="url(#a)"/><ellipse cx="1190" cy="260" rx="410" ry="330" fill="url(#b)" opacity=".6"/>
+  <path d="M-40 730 160 520l169 60 180-210 218 270 252-300 221 185 257-235 404 440Z" fill="#091112" opacity=".78" filter="url(#f)"/>
+  <path d="M1050 760c60-263 177-397 315-528" stroke="#c9ff70" stroke-width="3" opacity=".5" fill="none"/>
+  <text x="70" y="85" fill="#dbe3dc" font-family="monospace" font-size="18" letter-spacing="6">WORLD STUDY / 01</text>
+</svg>

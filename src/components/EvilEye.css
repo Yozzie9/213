@@ -1,0 +1,6 @@
+.evil-eye-container,
+.evil-eye-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

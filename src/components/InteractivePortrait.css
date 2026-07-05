@@ -1,0 +1,75 @@
+.interactive-portrait {
+  --reveal-x: 50%;
+  --reveal-y: 45%;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  isolation: isolate;
+  background: #111820;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.interactive-portrait__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% center;
+  user-select: none;
+  pointer-events: none;
+}
+
+.interactive-portrait__image--base {
+  filter: saturate(.82) brightness(.84) contrast(1.08);
+  transform: translateY(-0.7%) scale(1.015);
+}
+
+.interactive-portrait__image--reveal {
+  z-index: 1;
+  opacity: 0;
+  object-position: 50% center;
+  transform: scale(1.015);
+  transition: opacity .35s ease;
+  -webkit-mask-image: radial-gradient(circle 150px at var(--reveal-x) var(--reveal-y), #000 0 38%, rgba(0,0,0,.94) 52%, rgba(0,0,0,.5) 72%, transparent 100%);
+  mask-image: radial-gradient(circle 150px at var(--reveal-x) var(--reveal-y), #000 0 38%, rgba(0,0,0,.94) 52%, rgba(0,0,0,.5) 72%, transparent 100%);
+}
+
+.interactive-portrait.is-active .interactive-portrait__image--reveal { opacity: 1; }
+
+.interactive-portrait::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  pointer-events: none;
+  border: 1px solid rgba(255,255,255,.14);
+  background: linear-gradient(180deg, rgba(3,7,10,.08), transparent 46%, rgba(3,7,10,.36));
+}
+
+.interactive-portrait__hint {
+  position: absolute;
+  z-index: 3;
+  left: 15px;
+  bottom: 14px;
+  color: rgba(255,255,255,.54);
+  font: 400 7px 'DM Mono', monospace;
+  letter-spacing: .16em;
+  pointer-events: none;
+  transition: opacity .25s ease;
+}
+
+.interactive-portrait.is-active .interactive-portrait__hint { opacity: .22; }
+
+@media (max-width: 760px) {
+  .interactive-portrait__image--reveal {
+    -webkit-mask-image: radial-gradient(circle 115px at var(--reveal-x) var(--reveal-y), #000 0 38%, rgba(0,0,0,.92) 55%, transparent 100%);
+    mask-image: radial-gradient(circle 115px at var(--reveal-x) var(--reveal-y), #000 0 38%, rgba(0,0,0,.92) 55%, transparent 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interactive-portrait__image--reveal { transition: none; }
+}
