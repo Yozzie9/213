@@ -4,6 +4,7 @@ import ChromaKeyVideo from './components/ChromaKeyVideo.jsx'
 import InteractivePortrait from './components/InteractivePortrait.jsx'
 import ProjectCarousel from './components/ProjectCarousel.jsx'
 import ModelViewer from './components/ModelViewer.jsx'
+import StarExploration from './components/StarExploration.jsx'
 
 const maralreiPages = Array.from(
   { length: 25 },
@@ -216,6 +217,7 @@ function App() {
         </button>
         <nav className={menuOpen ? 'nav-links is-open' : 'nav-links'} aria-label="Primary navigation">
           <a href="#profile" onClick={closeMenu}>ABOUT</a>
+          <a href="#star-exploration" onClick={closeMenu}>STAR EXPLORATION</a>
           <a href="#work" onClick={closeMenu}>WORK</a>
           <a href="#capabilities" onClick={closeMenu}>CAPABILITIES</a>
         </nav>
@@ -316,11 +318,13 @@ function App() {
         </div>
       </section>
 
+      <StarExploration />
+
       <section className="work section-space" id="work">
         <div className="page-shell">
           <div className="work-header" data-reveal>
             <div>
-              <span className="section-index">02 / SELECTED WORK</span>
+              <span className="section-index">03 / SELECTED WORK</span>
               <h2>SELECTED<br /><em>PROJECTS</em></h2>
             </div>
             <div className="work-feature-preview">
@@ -337,7 +341,7 @@ function App() {
 
       <section className="capabilities section-space page-shell" id="capabilities">
         <div className="capabilities-heading" data-reveal>
-          <span className="section-index">03 / CAPABILITIES</span>
+          <span className="section-index">04 / CAPABILITIES</span>
           <h2>FROM THE FIRST SKETCH<br />TO THE <em>FINAL SYSTEM.</em></h2>
         </div>
         <div className="capability-grid">
@@ -364,7 +368,7 @@ function App() {
         <div className="contact-orb" aria-hidden="true" />
         <div className="contact-grid" aria-hidden="true" />
         <div className="contact-inner page-shell">
-          <span className="section-index">04 / CONTACT</span>
+          <span className="section-index">05 / CONTACT</span>
           <div className="contact-main contact-main--model" data-reveal>
             <div className="contact-copy">
               <p>HAVE A PROJECT IN MIND?</p>
