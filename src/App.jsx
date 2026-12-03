@@ -11,11 +11,6 @@ const maralreiPages = Array.from(
   (_, index) => `/assets/maralrei-pages/page-${String(index + 1).padStart(2, '0')}.jpg`,
 )
 
-const motionCapturePages = Array.from(
-  { length: 5 },
-  (_, index) => `/assets/project-222-pages/page-${String(index + 1).padStart(2, '0')}.jpg`,
-)
-
 const ue5EnvironmentPages = Array.from(
   { length: 5 },
   (_, index) => `/assets/ue5-environment-pages/page-${String(index + 1).padStart(2, '0')}.jpg`,
@@ -66,21 +61,6 @@ const projects = [
     role: 'CONCEPT DESIGN / ART DIRECTION',
     url: '#contact',
     className: '',
-  },
-  {
-    index: '03',
-    title: 'Motion Capture Animation',
-    type: 'VFX / MOTION CAPTURE / PARTICLE FX',
-    year: '',
-    image: '/assets/motion-capture-cover.png',
-    pages: motionCapturePages,
-    video: '/assets/project-222-video.mp4',
-    videoPoster: '/assets/motion-capture-cover.png',
-    description: 'Motion Capture Animation is a VFX experiment exploring the concept of Qi in Chinese Kung Fu through motion-captured movement and particle effects. The workflow combines character preparation, motion capture cleanup, animation retargeting, mesh and particle processing, and real-time scene integration across Blender, Maya, MotionBuilder, and Unreal Engine 5.',
-    tags: ['BLENDER', 'MAYA', 'MOTIONBUILDER', 'UE5'],
-    role: 'VFX / MOTION CAPTURE / REAL-TIME FX',
-    url: '#contact',
-    className: 'project-card--wide',
   },
   {
     index: '04',
