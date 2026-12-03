@@ -11,7 +11,7 @@ const cardTags = ['GAME', '3D ROGUELIKE', 'GODOT 4.7', 'TEAM OF 2']
 const cardFacts = [
   ['ROLE', 'Team lead · Game design · Art direction'],
   ['ENGINE', 'Godot 4.7.2'],
-  ['TIMELINE', 'Sep – Nov 2026 · 24 builds'],
+  ['VERSIONS', '24 builds'],
   ['CONTEXT', 'UNSW DART9005 Capstone'],
 ]
 
@@ -29,7 +29,7 @@ const facts = [
   ['ROLE', 'Team lead · Game designer (systems & UX) · Art direction'],
   ['TEAM', 'Zhijie You + Kai Yu (character), with an AI-integrated pipeline'],
   ['ENGINE', 'Godot 4.7.2 · Windows PC'],
-  ['TIMELINE', 'Sep – Nov 2026 · 24 builds'],
+  ['VERSIONS', '24 builds, from the first test globe to the final build'],
   ['CONTEXT', 'UNSW DART9005 Capstone Studio'],
 ]
 
@@ -49,7 +49,7 @@ const pillars = [
 ]
 
 const numbers = [
-  ['24', 'BUILDS · 12 OCT – 24 NOV'],
+  ['24', 'BUILDS'],
   ['04', 'BIOMES ON ONE SPHERE'],
   ['08', 'WEAPONS × 3 LEVELS'],
   ['03', 'SIGNAL TOWERS'],
@@ -61,44 +61,40 @@ const shot = (file, date, label, source, fit = 'cover') => ({ src: `${A}/${file}
 
 const timeline = [
   {
-    when: 'SEP · WEEKS 1–3',
     title: 'From a flat map to a planet',
     text: [
       'I first tried a 2D, top-down version in the spirit of Brotato, then moved to a stylised 3D planet, partly because Kai Yu’s career direction is 3D.',
-      'Before any gameplay existed, I tested whether a whole planet could carry the game: generated test globes first, then a walkable prototype with radial gravity. By 1 October the planet had four regions and regional weather, and my design document (v1.0, 3 October) fixed the rules for everything that followed.',
+      'Before any gameplay existed, I tested whether a whole planet could carry the game: generated test globes first, then a walkable prototype with radial gravity. Next came four regions with regional weather, and my design document (v1.0) fixed the rules for everything that followed.',
     ],
     media: [
       { type: 'strip', items: [
-        shot('concept-style-target.webp', '28 SEP', 'Style target', 'AI concept image'),
-        shot('early-globe-test.webp', '28 SEP', 'First globe test', 'Procedural sphere'),
-        shot('early-walkable-prototype.webp', 'LATE SEP', 'Walkable prototype', 'Radial gravity'),
-        shot('early-four-regions.webp', '1 OCT', 'Four regions', 'First biome layout'),
+        shot('concept-style-target.webp', '', 'Style target', 'AI concept image'),
+        shot('early-globe-test.webp', '', 'First globe test', 'Procedural sphere'),
+        shot('early-walkable-prototype.webp', '', 'Walkable prototype', 'Radial gravity'),
+        shot('early-four-regions.webp', '', 'Four regions', 'First biome layout'),
       ] },
-      { type: 'compare', before: `${A}/slider-planet-oct.webp`, after: `${A}/slider-planet-nov.webp`, beforeLabel: '1 OCT 2026', afterLabel: '28 NOV · FINAL', caption: 'Drag to compare the planet on 1 October with the final build.' },
+      { type: 'compare', before: `${A}/slider-planet-oct.webp`, after: `${A}/slider-planet-nov.webp`, beforeLabel: 'FIRST VERSION', afterLabel: 'FINAL BUILD', caption: 'Drag to compare the first four-region planet with the final build.' },
     ],
   },
   {
-    when: 'OCT 12–14',
     title: 'A playable loop on placeholders',
     text: [
-      'Four milestones in three days turned the rules into a loop: combat and the three-round tower repair; the minimap, interaction highlights and grass streaming; creatures, attack effects and hit feedback; then weapons, the workbench shop and the day–night cycle. Each one started from my written request.',
-      'My original hook, a music-driven QTE with a different 90-second repair mini-game for every round, was too complex for our timeline. I replaced it with hold-to-repair and protected the loop instead, so by the Week 7 presentation the game could be played from landing to the first repaired tower.',
+      'My original hook, a music-driven QTE with a different 90-second repair mini-game for every round, was too complex for our timeline. I replaced it with hold-to-repair and protected the loop instead, so the first playable version already ran from landing to the first repaired tower.',
     ],
     media: [
       { type: 'strip', items: [
-        shot('design-gdd-repair.webp', '3 OCT', 'Planned: three repair mini-games', 'My design document (Chinese)', 'contain'),
-        shot('early-repair-hold-e.webp', '13 OCT', 'Built: hold E to repair', 'Automated test render'),
-        shot('final-repair.webp', '28 NOV', 'Repair round, final build', 'Recorded on my laptop'),
+        shot('design-gdd-repair.webp', '', 'Planned: three repair mini-games', 'My design document (Chinese)', 'contain'),
+        shot('early-repair-hold-e.webp', '', 'Built: hold E to repair', 'Automated test render'),
+        shot('final-repair.webp', '', 'Repair round, final build', 'Recorded on my laptop'),
       ] },
       { type: 'pair', title: 'Growth: from diagram to screen', items: [
-        shot('design-growth-flow.webp', '30 SEP', 'One-run growth flow v0.1', 'Loop diagram (Chinese)', 'contain'),
-        shot('early-cards.webp', '12 OCT', 'First level-up cards', 'Text only'),
-        shot('final-cards.webp', '28 NOV', 'Final cards', 'Icons and upgrade levels'),
+        shot('design-growth-flow.webp', '', 'One-run growth flow v0.1', 'Loop diagram (Chinese)', 'contain'),
+        shot('early-cards.webp', '', 'First level-up cards', 'Text only'),
+        shot('final-cards.webp', '', 'Final cards', 'Icons and upgrade levels'),
       ] },
     ],
   },
   {
-    when: 'OCT 13 → NOV 28',
     title: 'Readable combat',
     text: [
       'Combat follows one rule from my design document: every attack is announced on the ground, and its direction is fixed when the warning appears, so it can be dodged by walking.',
@@ -106,82 +102,75 @@ const timeline = [
     ],
     media: [
       { type: 'strip', items: [
-        shot('early-creatures.webp', '13 OCT', 'Placeholder creatures', 'Free CC0 models'),
-        shot('early-slam-warning.webp', '13 OCT', 'Warning before a slam', 'Double ring on the ground'),
-        shot('final-boss-slam.webp', '28 NOV', 'Boss slam', 'Same rule, final build'),
+        shot('early-creatures.webp', '', 'Placeholder creatures', 'Free CC0 models'),
+        shot('early-slam-warning.webp', '', 'Warning before a slam', 'Double ring on the ground'),
+        shot('final-boss-slam.webp', '', 'Boss slam', 'Same rule, final build'),
       ] },
     ],
   },
   {
-    when: 'NOV 2–8',
     title: 'Our own models replace the placeholders',
     text: [
-      'I generated base meshes in Tripo from our concept images, then retopologised and UV-unwrapped them in Blender. The ship, supply drone and three towers arrived on 2 November; my eight weapons, each with three visible upgrade levels, on 8 November.',
+      'I generated base meshes in Tripo from our concept images, then retopologised and UV-unwrapped them in Blender. The ship, supply drone and three towers came first, then my eight weapons, each with three visible upgrade levels.',
       'Scale was a design question, not only an art one: we rendered the ship at 18, 22, 26 and 30 metres beside the 2.1-metre astronaut and settled on 24, where the hatch is taller than the character.',
     ],
     media: [
       { type: 'compare', before: `${A}/slider-weapons-kit.webp`, after: `${A}/slider-weapons-mine.webp`, beforeLabel: 'PLACEHOLDER KIT', afterLabel: 'MY EIGHT WEAPONS', ratio: '1944 / 843', caption: 'Same layout, same scale: the free placeholder kit we tested with against my eight weapons at levels 1–3.' },
       { type: 'strip', items: [
-        shot('concept-tower.webp', '28 SEP', 'First tower idea', 'AI concept image'),
-        shot('towers-blender.webp', 'BY 2 NOV', 'My retopology and UVs', 'Tripo base meshes in Blender', 'contain'),
-        shot('tower-in-engine.webp', '2 NOV', 'Tower 2 in the engine', 'Automated test render'),
-        shot('final-tower3.webp', '28 NOV', 'Tower 3 under attack', 'Recorded on my laptop'),
+        shot('concept-tower.webp', '', 'First tower idea', 'AI concept image'),
+        shot('towers-blender.webp', '', 'My retopology and UVs', 'Tripo base meshes in Blender', 'contain'),
+        shot('tower-in-engine.webp', '', 'Tower 2 in the engine', 'Automated test render'),
+        shot('final-tower3.webp', '', 'Tower 3 under attack', 'Recorded on my laptop'),
       ] },
-      { type: 'figure', item: shot('ship-scale-study.webp', '2 NOV', 'Ship scale study', '18 / 22 / 26 / 30 m beside the 2.1 m astronaut', 'natural'), narrow: true },
+      { type: 'figure', item: shot('ship-scale-study.webp', '', 'Ship scale study', '18 / 22 / 26 / 30 m beside the 2.1 m astronaut', 'natural'), narrow: true },
     ],
   },
   {
-    when: 'NOV 2–13',
     title: 'UI: function first, then visual design',
-    text: [
-      'The first HUD and shop were functional developer screens. On 2 November I set the UI’s scope and eight decisions (Esc-only pause, no help bar, a Yooni portrait, no gamepad), which went into a 22-screen plan drafted with Claude. On 5 November I asked for the shop to pause the game, because players were being attacked while they shopped.',
-      'On 8 November I made three mock-ups with ChatGPT image generation and checked them against the real controls; the action bar, for example, had to follow the real key order. The UI was then built in nine review rounds by 13 November, under my rule that every screen must still fit at 130% text size.',
-    ],
+    text: [],
     media: [
       { type: 'strip', items: [
-        shot('early-hud.webp', '13 OCT', 'First HUD and minimap', 'Automated test render'),
-        shot('mockup-hud.webp', '8 NOV', 'HUD mock-up', 'My ChatGPT image'),
-        shot('final-combat-hud.webp', '28 NOV', 'Final HUD', 'Recorded on my laptop'),
+        shot('early-hud.webp', '', 'First HUD and minimap', 'Automated test render'),
+        shot('mockup-hud.webp', '', 'HUD mock-up', 'My ChatGPT image'),
+        shot('final-combat-hud.webp', '', 'Final HUD', 'Recorded on my laptop'),
       ] },
       { type: 'strip', items: [
-        shot('early-shop.webp', '14 OCT', 'First shop', 'World kept running'),
-        shot('mockup-shop.webp', '8 NOV', 'Shop mock-up', 'My ChatGPT image'),
-        shot('final-shop.webp', '28 NOV', 'Final shop', 'Game paused while shopping'),
+        shot('early-shop.webp', '', 'First shop', 'World kept running'),
+        shot('mockup-shop.webp', '', 'Shop mock-up', 'My ChatGPT image'),
+        shot('final-shop.webp', '', 'Final shop', 'Game paused while shopping'),
       ] },
     ],
   },
   {
-    when: 'NOV 14–17',
     title: 'Environment art round and bosses',
     text: [
-      'Art round 1 replaced the first environment assets with a cartoon set, and every view was compared from the same camera, before and after. The two bosses followed on 17 November.',
+      'Art round 1 replaced the first environment assets with a cartoon set, and every view was compared from the same camera, before and after. The two bosses followed.',
     ],
     media: [
       { type: 'compare-row', items: [
-        { before: `${A}/slider-forest-nov14.webp`, after: `${A}/slider-forest-nov16.webp`, beforeLabel: '14 NOV', afterLabel: '16 NOV', caption: 'Forest, same camera', name: 'forest' },
-        { before: `${A}/slider-desert-nov14.webp`, after: `${A}/slider-desert-nov16.webp`, beforeLabel: '14 NOV', afterLabel: '16 NOV', caption: 'Desert, same camera', name: 'desert' },
+        { before: `${A}/slider-forest-nov14.webp`, after: `${A}/slider-forest-nov16.webp`, beforeLabel: 'BEFORE', afterLabel: 'AFTER', caption: 'Forest, same camera', name: 'forest' },
+        { before: `${A}/slider-desert-nov14.webp`, after: `${A}/slider-desert-nov16.webp`, beforeLabel: 'BEFORE', afterLabel: 'AFTER', caption: 'Desert, same camera', name: 'desert' },
       ] },
       { type: 'strip', items: [
-        shot('early-desert.webp', '1 OCT', 'First desert pass', 'Automated test render'),
-        shot('final-desert-storm.webp', '28 NOV', 'Final desert, sandstorm', 'Recorded on my laptop'),
-        shot('final-boss-ring.webp', '28 NOV', 'Boss defeated, tower back online', 'Recorded on my laptop'),
+        shot('early-desert.webp', '', 'First desert pass', 'Automated test render'),
+        shot('final-desert-storm.webp', '', 'Final desert, sandstorm', 'Recorded on my laptop'),
+        shot('final-boss-ring.webp', '', 'Boss defeated, tower back online', 'Recorded on my laptop'),
       ] },
     ],
   },
   {
-    when: 'NOV 17–28',
     title: 'Character, sound and the opening film',
     text: [
-      'I briefed Kai Yu with a concept image, a 20,000-face budget and an animation list. When the model arrived three weeks late, we had kept testing with a placeholder astronaut and had an export specification ready, so Yooni was in the game within a day, with procedural walking and his roll and back-dodge tied to the dash. His textures did not make it in time.',
+      'I briefed Kai Yu with a concept image, a 20,000-face budget and an animation list. When the model arrived two weeks late, we had kept testing with a placeholder astronaut and had an export specification ready, so Yooni was in the game within a day, with procedural walking and his roll and back-dodge tied to the dash. His textures did not make it in time.',
       'I rejected a first set of free sounds; the final game uses 157 sound events built from professional Sonniss recordings. The 58-second opening film was generated in Seedance 2.5 from my script, storyboard and three-view designs.',
     ],
     media: [
       { type: 'strip', items: [
-        shot('yooni-concept.webp', '3 SEP', 'Character concept', 'The image in my brief', 'contain'),
-        shot('yooni-placeholder.webp', '14 OCT', 'Placeholder astronaut', 'Automated test render'),
-        shot('yooni-maya.webp', 'NOV', 'Model in Maya', 'Kai Yu’s work', 'contain'),
-        shot('yooni-arnold.webp', 'NOV', 'Render in Arnold', 'Kai Yu’s work', 'contain'),
-        shot('final-desert-yooni.webp', '28 NOV', 'Yooni in the final build', 'Recorded on my laptop'),
+        shot('yooni-concept.webp', '', 'Character concept', 'The image in my brief', 'contain'),
+        shot('yooni-placeholder.webp', '', 'Placeholder astronaut', 'Automated test render'),
+        shot('yooni-maya.webp', '', 'Model in Maya', 'Kai Yu’s work', 'contain'),
+        shot('yooni-arnold.webp', '', 'Render in Arnold', 'Kai Yu’s work', 'contain'),
+        shot('final-desert-yooni.webp', '', 'Yooni in the final build', 'Recorded on my laptop'),
       ] },
     ],
   },
@@ -202,7 +191,7 @@ const thenNow = [
 const lessons = [
   ['Cutting the music QTE', 'My most original idea was also the riskiest. Replacing it with hold-to-repair protected the loop, but the game lost its most distinctive mechanic.', 'Prototype the riskiest mechanic first, before content is built around it.'],
   ['A whole planet vs performance', 'Grass now streams ahead of the player on background threads: 56% → 98.9% ready while sprinting, and the slowest frames fell from 9 ms to 2 ms.', 'Set a performance budget per biome from day one, and test on the target hardware every round.'],
-  ['When a hand-off slips', 'The character model arrived three weeks late. With a placeholder and an export specification ready, it was in the game within a day.', 'Ask for a rough blockout early, and build buffers into every milestone.'],
+  ['When a hand-off slips', 'The character model arrived two weeks late. With a placeholder and an export specification ready, it was in the game within a day.', 'Ask for a rough blockout early, and build buffers into every milestone.'],
 ]
 
 const gallery = [
@@ -589,7 +578,7 @@ function ProjectPage({ origin, closing, onClose, onExited }) {
           <div className="page-shell sx-inner">
             <header className="sx-head">
               <div>
-                <p className="sx-label">CASE STUDY · UNSW DART9005 CAPSTONE · 2026</p>
+                <p className="sx-label">CASE STUDY · UNSW DART9005 CAPSTONE</p>
                 <h2 id="sx-title" className="sx-title">STAR <em>Exploration</em></h2>
                 <p className="sx-cn">星际探险</p>
               </div>
@@ -629,7 +618,7 @@ function ProjectPage({ origin, closing, onClose, onExited }) {
                   <g transform="rotate(-16 300 300)"><path d="M592 300 A292 86 0 0 1 8 300" /></g>
                   <g transform="rotate(12 300 300)"><path className="sx-orbit-faint" d="M560 300 A260 58 0 0 1 40 300" /></g>
                 </svg>
-                <span className="sx-planet-tag">FINAL BUILD · 28 NOV 2026</span>
+                <span className="sx-planet-tag">FINAL BUILD</span>
               </div>
               <div className="sx-idea">
                 <p className="sx-label">THE IDEA</p>
@@ -664,8 +653,7 @@ function ProjectPage({ origin, closing, onClose, onExited }) {
             <div className="sx-process" id="sx-process">
               <div className="sx-process-head" data-sx-reveal>
                 <p className="sx-label">HOW IT WAS MADE</p>
-                <h3>From the first test globe<br />to the <em>final build.</em></h3>
-                <p className="sx-body">Every round followed the same loop: I wrote a request with the rule, the numbers and references; an AI coding agent built it in a copy of the project with automated tests; I reviewed the screenshots and results, and only then was it installed behind a checkpoint and play-tested on my laptop. My notes became the next request. Automated test renders below come from the cloud copy of the project, so they show how a build looked, not how it ran.</p>
+                <h3>From the first test globe <br />to the <em>final build.</em></h3>
               </div>
 
               <ol className="sx-timeline">
@@ -673,12 +661,11 @@ function ProjectPage({ origin, closing, onClose, onExited }) {
                   <li className="sx-stage" key={stage.title} data-sx-reveal>
                     <div className="sx-stage-rail">
                       <span className="sx-stage-n">{String(i + 1).padStart(2, '0')}</span>
-                      <span className="sx-stage-when">{stage.when}</span>
                     </div>
                     <div className="sx-stage-body">
                       <h4>{stage.title}</h4>
-                      <div className="sx-stage-text">{stage.text.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>
-                      <div className="sx-stage-media">
+                      {stage.text.length > 0 && <div className="sx-stage-text">{stage.text.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}</div>}
+                      <div className="sx-stage-media" style={stage.text.length ? undefined : { marginTop: 0 }}>
                         {stage.media.map((block, j) => <Media key={j} block={block} onOpen={setLightbox} />)}
                       </div>
                     </div>
@@ -717,7 +704,7 @@ function ProjectPage({ origin, closing, onClose, onExited }) {
             </div>
 
             <div className="sx-gallery" id="sx-gallery" data-sx-reveal>
-              <p className="sx-label">FINAL BUILD · RECORDED ON MY LAPTOP, 28 NOVEMBER 2026</p>
+              <p className="sx-label">FINAL BUILD · RECORDED ON MY LAPTOP</p>
               <div className="sx-gallery-grid">
                 {gallery.map((item) => (
                   <button type="button" key={item.src} className="sx-gallery-item" onClick={() => setLightbox(item)}>
@@ -913,7 +900,7 @@ export default function StarExploration() {
             </span>
 
             <span className="sx-card-main">
-              <span className="sx-card-kicker">FEATURED PROJECT · UNSW CAPSTONE 2026</span>
+              <span className="sx-card-kicker">FEATURED PROJECT · UNSW CAPSTONE</span>
               <span className="sx-card-title" id="sx-card-title">STAR<br />{' '}<em>Exploration</em></span>
               <span className="sx-card-cn">星际探险</span>
               <span className="sx-card-pitch" id="sx-card-pitch">A 3D roguelike on a small planet you can walk all the way around: land, explore four biomes, repair three signal towers under attack, then decide whether to push on or fly home.</span>
